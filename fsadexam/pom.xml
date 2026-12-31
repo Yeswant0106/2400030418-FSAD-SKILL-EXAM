@@ -21,6 +21,11 @@ https://maven.apache.org/xsd/maven-4.0.0.xsd">
 </properties>
 
 <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
 
     <!-- Spring Web -->
     <dependency>
