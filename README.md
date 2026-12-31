@@ -1,6 +1,6 @@
 # Invoice API
 
-[![Invoice API](https://github.com/Yeswant0106/2400030418-FSAD-SKILL-EXAM/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/2400030418-FSAD-SKILL-EXAM/actions/workflows/ci.yml)
+[![Invoice API](https://github.com/Yeswant0106/springboot-invoice-api/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/springboot-invoice-api/actions/workflows/ci.yml)
 
 Invoice management exercise using Spring Boot and MySQL.
 
